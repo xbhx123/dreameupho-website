@@ -124,11 +124,73 @@
     { id: "kumiko-father", name: "黄前健太郎", nameEn: "Kentarou Oumae", image: "assets/img/characters/support/kumiko-father.jpg", imageEn: "assets/img/characters/support/en/kumiko-father.jpg", group: "support",
       description: "公司职员，对即将面临升学的久美子接过部长职务一事颇有微词，总是在餐桌上与女儿话锋相对。",
       descriptionEn: "A company employee who has reservations about Kumiko taking on the role of band president as she prepares for the next stage of her education. The two often find themselves at odds across the dinner table." },
+    { id: "kaori-nakaseko", name: "中世古香织", nameEn: "Kaori Nakaseko", image: "assets/img/characters/support/kaori-nakaseko.jpg", imageEn: "assets/img/characters/support/en/kaori-nakaseko.jpg", group: "support",
+      description: "久美子一年级时北宇治吹奏部的学姐，曾是小号手。不愧于公认的天使称号，现在作为护士正处于救死扶伤的前线。自认明日香是她的特别，可总忘记她自己也有很多特别之处。",
+      descriptionEn: "A senior in the Kitauji Concert Band during Kumiko's first year, formerly a trumpet player. She lives up to her universally acknowledged title of \"angel,\" and now serves on the front lines of saving lives as a nurse. Asuka, she insists, is her special someone\u2014yet she always forgets how special she is." },
+    { id: "natsuki-nakagawa", name: "中川夏纪", nameEn: "Natsuki Nakagawa", image: "assets/img/characters/support/natsuki-nakagawa.jpg", imageEn: "assets/img/characters/support/en/natsuki-nakagawa.jpg", group: "support",
+      description: "去年和久美子同在低音声部的学姐，曾是上低音号手兼吹奏部副部长，现为安特卫普蓝乐队的吉他手/贝斯手。在与同一所大学的吉川优子同居前，靠重金属音乐和哥特装饰一时风头无两，现已受室友教训“改过自新”。常常自嘲追逐着某人的幻影，却总是后知后觉——她往往就在眼前。",
+      descriptionEn: "A senior from the bass section in Kumiko's second year, formerly a euphonium player and vice president of the band; now guitarist/bassist of the Antwerp Blue Band. Before moving in with Yuko Yoshikawa\u2014who attends the same university\u2014she made waves with heavy metal and gothic fashion; she has since been \"reformed\" under her roommate's stern tutelage. She likes to joke that she's been chasing someone's phantom, always the last to notice: that someone is usually right before her eyes." },
+    { id: "yuko-yoshikawa", name: "吉川优子", nameEn: "Yuko Yoshikawa", image: "assets/img/characters/support/yuko-yoshikawa.jpg", imageEn: "assets/img/characters/support/en/yuko-yoshikawa.jpg", group: "support",
+      description: "去年和久美子同在北宇治吹奏部的学姐，曾是小号手兼吹奏部部长，现为安特卫普蓝乐队的吉他手/主唱。在与同一所大学的中川夏纪同居前，一度贬低超辣麻婆豆腐和爵士摇滚，现已与室友共同“沉沦其中”。常常不平于世间不公，却又总躲在某人影子里，巴望着这份阴凉只庇护着自己。",
+      descriptionEn: "A senior in the Kitauji Concert Band in Kumiko's second year, formerly a trumpet player and president of the band; now guitarist and lead vocalist of the Antwerp Blue Band. Before moving in with Natsuki Nakagawa\u2014who attends the same university\u2014she once scorned ultra-spicy mapo tofu and jazz-rock; she has since sunk into both, right alongside her roommate. She rails against the injustice of the world, yet forever hides in someone's shadow\u2014secretly wishing that shade sheltered her alone." },
+    { id: "nozomi-kasaki", name: "伞木希美", nameEn: "Nozomi Kasaki", image: "assets/img/characters/support/nozomi-kasaki.jpg", imageEn: "assets/img/characters/support/en/nozomi-kasaki.jpg", group: "support",
+      description: "去年和久美子同在北宇治吹奏部的学姐，长笛手，现为大学管弦乐团的长笛次席。高中毕业后，为迎接全新生活而改造自己的妆容与性格，以其给人率真和英气的第一印象，连续荣登乐团人气投票月榜top3。但只有她自己在疑惑，这些无谓的付出到底是为了另一个人，还是长不大的伞木希美。",
+      descriptionEn: "A senior in the Kitauji Concert Band in Kumiko's second year, a flutist, now second-chair flute of her university orchestra. After graduation, she remade her look and her personality to greet a brand-new life, and her frank, gallant charm has kept her in the top 3 of the orchestra's monthly popularity polls ever since. Yet she alone wonders: are all these thankless efforts for the sake of someone else\u2014or for the Nozomi Kasaki who never grew up?" },
 
   ];
 
-  /* ---------- 资讯（暂无正式资讯，区块展示「锐意更新中」） ---------- */
-  var news = [];
+  /* ---------- 资讯（支持 Markdown 富媒体与结构化附件） ---------- */
+  var news = [
+    {
+      id: 1,
+      title: "制作组成员持续招募中 ＆ 游戏首批画面公开",
+      titleEn: "Member Recruitment Ongoing & First Game Screenshots Released",
+      date: "2026-08-15",
+      tag: "招募",
+      content: "《吹响吧！上低音号》三年级篇同人衍生视觉小说《DreamEupho 梦想悠风》制作组持续招募中！\n\n> 「通向未来的旋律♪ —— 北宇治高中吹奏乐部，向着全国大赛金奖的最后进发。」\n\n### 招募组别\n- **剧本组**：支线剧情设计、台词润色与演出脚本编排\n- **美术组**：立绘上色、CG插画绘制、UI界面设计与素材优化\n- **配音组 / 音乐组**：角色中文配音（或吹奏部声部配音）、管乐实录/编曲\n- **程序组**：游戏引擎逻辑（Ren'Py / Web）与多平台打包\n\n![游戏画面公开](assets/img/gallery/gallery-01.webp)\n\n欢迎各位热爱吹奏乐与京吹的同好加入我们！招募详情可查看站内招募页或加入官方交流群。\n\n- 玩家群：`1029729353`\n- 招募群：`1022882012`\n- 官方邮箱：[dreameupho@163.com](mailto:dreameupho@163.com)",
+      contentEn: "Sound! Euphonium 3rd Year Fan-made Visual Novel *DreamEupho* is recruiting new members!\n\n> \"A melody toward the future♪ — Kitauji High School Concert Band's final charge for national gold.\"\n\n### Open Roles\n- **Scenario**: Side routes, dialogue polishing, script direction\n- **Art**: Coloring, CG illustrations, UI design\n- **Voice & Music**: Voice acting, instrumental recording and arrangements\n- **Programming**: Game engine development (Ren'Py / Web) and packaging\n\n![Game Preview](assets/img/gallery/gallery-01.webp)\n\nWe warmly welcome everyone who loves wind music to join us! Check the recruit page for full details or join our community groups.",
+      attachments: [
+        {
+          name: "DreamEupho_Recruitment_Guide_2026.pdf",
+          nameEn: "DreamEupho_Recruitment_Guide_2026.pdf",
+          url: "content/招募文案.md",
+          size: "1.2 MB",
+          type: "pdf",
+          desc: "制作组详细招募简章与岗位任职要求",
+          descEn: "Detailed Recruitment Guide & Job Requirements"
+        },
+        {
+          name: "DreamEupho_HighRes_Wallpapers_Pack.zip",
+          nameEn: "DreamEupho_HighRes_Wallpapers_Pack.zip",
+          url: "assets/img/logo/DreamEupho_LOGO_a.png",
+          size: "36.8 MB",
+          type: "zip",
+          desc: "官方高清宣传壁纸与立绘合集包",
+          descEn: "Official High-Res Wallpapers & Character Art Pack"
+        }
+      ]
+    },
+    {
+      id: 2,
+      title: "开发日志 Vol.1 — 管乐演出系统与UI界面迭代",
+      titleEn: "Dev Log Vol.1 — Band Performance System & UI Iteration",
+      date: "2026-08-10",
+      tag: "开发",
+      content: "在《DreamEupho 梦想悠风》开发进程中，我们重构了独奏与合奏演出表现逻辑。\n\n> 视觉小说不仅是阅读体验，更是声音与心跳的共鸣。\n\n### 本次开发要点\n- **管乐音效管线**：独立分轨混音与动态声场衰减；\n- **演出特效引擎**：支持总谱式对白框与乐符微动效；\n- **多端适配优化**：全面支持 PC 与移动端触控操作。\n\n![开发画面演示](assets/img/gallery/gallery-04.webp)\n\n更多系统演示将在近期发布，敬请期待！",
+      contentEn: "In the latest development cycle of *DreamEupho*, we have revamped the solo and ensemble performance presentation.\n\n> A visual novel is not just reading—it is the resonance of sound and heartbeat.\n\n### Development Highlights\n- **Audio Pipeline**: Independent track mixing and dynamic sound field attenuation;\n- **Performance Engine**: Score-inspired dialogue boxes with musical note animations;\n- **Cross-Platform Support**: Full optimization for PC and mobile touch devices.\n\n![Dev Preview](assets/img/gallery/gallery-04.webp)",
+      attachments: []
+    },
+    {
+      id: 3,
+      title: "关于本作同人非盈利性质与版权声明",
+      titleEn: "Notice Regarding Unofficial Non-Profit Nature & Copyright",
+      date: "2026-08-01",
+      tag: "公告",
+      content: "本作是由 DreamEupho 制作组独立制作的《吹响吧！上低音号》同人衍生视觉小说，特此声明：\n\n1. **完全免费**：游戏永久免费，绝不包含任何商业收费或盈利行为；\n2. **独立资产**：不直接使用官方音画素材，所有资产均为原创或合法授权；\n3. **多语支持**：中文配音为主，多语言文本辅以严谨本地化校对。",
+      contentEn: "This is an independent fan-made visual novel based on Sound! Euphonium:\n\n1. **Completely Free**: The game is and always will be 100% free, with no commercial monetization;\n2. **Independent Assets**: No direct official assets are used; all assets are created or legally licensed;\n3. **Language Support**: Primarily Chinese voice acting with localized text.",
+      attachments: []
+    }
+  ];
 
   /* ---------- 游戏画面轮播（按语言显示对应语言版本画面） ---------- */
   /* 中文序列 [01,04,11,06,02] ↔ 英文序列 [13,08,09,06,12] 一一对应同一画面
@@ -229,7 +291,16 @@
     mainChars:    { zh: "主要角色", en: "Main Characters" },
     supportChars: { zh: "配角阵容", en: "Supporting Cast" },
     mysteryTag:   { zh: "AN UNKNOWN MELODY…", en: "AN UNKNOWN MELODY…" },
-    newsAll:      { zh: "查看全部", en: "VIEW ALL" },
+    newsAll:      { zh: "查看全部资讯 →", en: "VIEW ALL NEWS →" },
+    newsPageTitle:{ zh: "资讯更新", en: "Latest News & Updates" },
+    newsPageSub:  { zh: "追踪制作进展、招募动态、官方公告与资源下载", en: "Follow development progress, recruitment, official announcements and downloads" },
+    tagAll:       { zh: "全部", en: "ALL" },
+    tagNotice:    { zh: "公告", en: "NOTICE" },
+    tagRecruit:   { zh: "招募", en: "RECRUIT" },
+    tagDev:       { zh: "开发日志", en: "DEV LOGS" },
+    tagResource:  { zh: "资源下载", en: "DOWNLOADS" },
+    newsEmptyText:{ zh: "该分类下暂无资讯", en: "No news in this category yet" },
+    resetFilter:  { zh: "查看全部资讯", en: "View All News" },
     ctaLine:      { zh: "梦想悠风制作组万分期待您的加入！", en: "Everyone at DreamEupho Studio can't wait to welcome you aboard!" },
     ctaSub:       { zh: "持续招募中 · 剧本 / 美术 / 配音 / 音乐 / 程序 / 运营 / 翻译", en: "Recruiting · Scenario / Art / Voice / Music / Programming / Operations / Translation" },
     ctaBtn:       { zh: "查看岗位详情 →", en: "SEE OPEN POSITIONS →" },
