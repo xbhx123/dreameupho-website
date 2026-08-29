@@ -111,6 +111,86 @@
       "descriptionEn": "A new member of this year's band, and a brand-new tuba player. The culprit behind Kaho's losing streak. She dreams about living as a pirate, but has now \"fallen\" to relying on manzai jokes and friend-donated snacks to survive."
     },
     {
+      "id": "kenzaki-ririka",
+      "name": "剑崎梨梨花",
+      "image": "assets/img/characters/support/kenzaki-ririka.jpg",
+      "group": "support",
+      "description": "久美子在高二结识的“可爱”后辈，双簧管乐手。双簧乐器会会长、“早上一个鸡蛋，一天全部健康”理念的开创者、小奏皮厨房的监督者，热衷于发现新奇事物，并为己所用。",
+      "imageEn": "assets/img/characters/support/en/kenzaki-ririka.jpg",
+      "nameEn": "Ririka Kenzaki",
+      "descriptionEn": "Another \"cute\" underclassman from Kumiko's second year, an oboe player. President of the Double Reed Club, founder of the \"one egg in the morning keeps you healthy all day\" philosophy, and supervisor of Kanade's Kitchen. She lives to discover novel things—and to make them her own."
+    },
+    {
+      "id": "tanaka-asuka",
+      "name": "田中明日香",
+      "image": "assets/img/characters/support/tanaka-asuka.jpg",
+      "group": "support",
+      "description": "久美子一年级时同在低音声部的学姐，曾是上低音号手。考上京都大学后，留给久美子的除去唯她才能理解的幽默感，也只剩下些触不可及的珍贵回忆，是久美子最仰慕的人。",
+      "imageEn": "assets/img/characters/support/en/tanaka-asuka.jpg",
+      "nameEn": "Asuka Tanaka",
+      "descriptionEn": "A senior from the bass section during Kumiko's first year, formerly a euphonium player. After leaving for Kyoto University, what remained with Kumiko were a brand of humor only Kumiko could understand, and precious memories now forever out of reach. She is the person Kumiko admires most."
+    },
+    {
+      "id": "ogasawara-haruka",
+      "name": "小笠原晴香",
+      "image": "assets/img/characters/support/ogasawara-haruka.jpg",
+      "group": "support",
+      "description": "久美子一年级时北宇治吹奏部的部长，上低音萨克斯乐手。以温柔著称的爱哭鬼，曾以此风靡校报版面，可一旦遇到值得坚持的人或事物，她从来不会让人失望。",
+      "imageEn": "assets/img/characters/support/en/ogasawara-haruka.jpg",
+      "nameEn": "Haruka Ogasawara",
+      "descriptionEn": "President of the Kitauji Concert Band in Kumiko's first year, a baritone saxophone player. A kind-hearted crybaby whose tearful moments once filled the school newspaper, she may be easily moved to tears, but she will never disappoint when it comes to the people and things she truly believes in."
+    },
+    {
+      "id": "kaori-nakaseko",
+      "name": "中世古香织",
+      "nameEn": "Kaori Nakaseko",
+      "image": "assets/img/characters/support/kaori-nakaseko.jpg",
+      "imageEn": "assets/img/characters/support/en/kaori-nakaseko.jpg",
+      "group": "support",
+      "description": "久美子一年级时北宇治吹奏部的学姐，曾是小号手。不愧于公认的天使称号，现在作为护士正处于救死扶伤的前线。自认明日香是她的特别，可总忘记她自己也有很多特别之处。",
+      "descriptionEn": "A senior in the Kitauji Concert Band during Kumiko's first year, formerly a trumpet player. She lives up to her universally acknowledged title of \"angel,\" and now serves on the front lines of saving lives as a nurse. Asuka, she insists, is her special someone—yet she always forgets how special she is."
+    },
+    {
+      "id": "natsuki-nakagawa",
+      "name": "中川夏纪",
+      "nameEn": "Natsuki Nakagawa",
+      "image": "assets/img/characters/support/natsuki-nakagawa.jpg",
+      "imageEn": "assets/img/characters/support/en/natsuki-nakagawa.jpg",
+      "group": "support",
+      "description": "去年和久美子同在低音声部的学姐，曾是上低音号手兼吹奏部副部长，现为安特卫普蓝乐队的吉他手/贝斯手。在与同一所大学的吉川优子同居前，靠重金属音乐和哥特装饰一时风头无两，现已受室友教训“改过自新”。常常自嘲追逐着某人的幻影，却总是后知后觉——她往往就在眼前。",
+      "descriptionEn": "A senior from the bass section in Kumiko's second year, formerly a euphonium player and vice president of the band; now guitarist/bassist of the Antwerp Blue Band. Before moving in with Yuko Yoshikawa—who attends the same university—she made waves with heavy metal and gothic fashion; she has since been \"reformed\" under her roommate's stern tutelage. She likes to joke that she's been chasing someone's phantom, always the last to notice: that someone is usually right before her eyes."
+    },
+    {
+      "id": "yuko-yoshikawa",
+      "name": "吉川优子",
+      "nameEn": "Yuko Yoshikawa",
+      "image": "assets/img/characters/support/yuko-yoshikawa.jpg",
+      "imageEn": "assets/img/characters/support/en/yuko-yoshikawa.jpg",
+      "group": "support",
+      "description": "去年和久美子同在北宇治吹奏部的学姐，曾是小号手兼吹奏部部长，现为安特卫普蓝乐队的吉他手/主唱。在与同一所大学的中川夏纪同居前，一度贬低超辣麻婆豆腐和爵士摇滚，现已与室友共同“沉沦其中”。常常不平于世间不公，却又总躲在某人影子里，巴望着这份阴凉只庇护着自己。",
+      "descriptionEn": "A senior in the Kitauji Concert Band in Kumiko's second year, formerly a trumpet player and president of the band; now guitarist and lead vocalist of the Antwerp Blue Band. Before moving in with Natsuki Nakagawa—who attends the same university—she once scorned ultra-spicy mapo tofu and jazz-rock; she has since sunk into both, right alongside her roommate. She rails against the injustice of the world, yet forever hides in someone's shadow—secretly wishing that shade sheltered her alone."
+    },
+    {
+      "id": "nozomi-kasaki",
+      "name": "伞木希美",
+      "nameEn": "Nozomi Kasaki",
+      "image": "assets/img/characters/support/nozomi-kasaki.jpg",
+      "imageEn": "assets/img/characters/support/en/nozomi-kasaki.jpg",
+      "group": "support",
+      "description": "去年和久美子同在北宇治吹奏部的学姐，长笛手，现为大学管弦乐团的长笛次席。高中毕业后，为迎接全新生活而改造自己的妆容与性格，以其给人率真和英气的第一印象，连续荣登乐团人气投票月榜top3。但只有她自己在疑惑，这些无谓的付出到底是为了另一个人，还是长不大的伞木希美。",
+      "descriptionEn": "A senior in the Kitauji Concert Band in Kumiko's second year, a flutist, now second-chair flute of her university orchestra. After graduation, she remade her look and her personality to greet a brand-new life, and her frank, gallant charm has kept her in the top 3 of the orchestra's monthly popularity polls ever since. Yet she alone wonders: are all these thankless efforts for the sake of someone else—or for the Nozomi Kasaki who never grew up?"
+    },
+    {
+      "id": "kaizuka-mizore",
+      "name": "铠冢霙",
+      "image": "assets/img/characters/support/kaizuka-mizore.jpg",
+      "group": "support",
+      "description": "去年和久美子同在北宇治吹奏部的学姐，双簧管乐手，现为京都音乐大学的学生。在新校园里，极高的音乐理解与神秘的生活作风让人不禁心驰神往，已使她被动拥有一个由若干聒噪学妹组建的应援会。然而，她宁愿所有都在改变，也仍执拗地固守心底一块小小的净土，留给她最珍视的另一个人。",
+      "imageEn": "assets/img/characters/support/en/kaizuka-mizore.jpg",
+      "nameEn": "Mizore Yoroizuka",
+      "descriptionEn": "A senior in the Kitauji Concert Band during Kumiko's second year, an oboe player now studying at Kyoto University of Music. On her new campus, her profound musical insight and enigmatic lifestyle have earned her a fan club of boisterous underclassmen. Yet she still guards a small sanctuary in her heart, reserved for the person she treasures most."
+    },
+    {
       "id": "tsukinaga-motomu",
       "name": "月永求",
       "image": "assets/img/characters/support/tsukinaga-motomu.jpg",
@@ -141,16 +221,6 @@
       "descriptionEn": "An underclassman Kumiko met in her second year, a tuba player. Pint-sized and sweetly innocent, she spends most of her time cosplaying as Mirei's bag charm—yet on the walk home, she will sometimes let slip a heart of her own."
     },
     {
-      "id": "kenzaki-ririka",
-      "name": "剑崎梨梨花",
-      "image": "assets/img/characters/support/kenzaki-ririka.jpg",
-      "group": "support",
-      "description": "久美子在高二结识的“可爱”后辈，双簧管乐手。双簧乐器会会长、“早上一个鸡蛋，一天全部健康”理念的开创者、小奏皮厨房的监督者，热衷于发现新奇事物，并为己所用。",
-      "imageEn": "assets/img/characters/support/en/kenzaki-ririka.jpg",
-      "nameEn": "Ririka Kenzaki",
-      "descriptionEn": "Another \"cute\" underclassman from Kumiko's second year, an oboe player. President of the Double Reed Club, founder of the \"one egg in the morning keeps you healthy all day\" philosophy, and supervisor of Kanade's Kitchen. She lives to discover novel things—and to make them her own."
-    },
-    {
       "id": "kamataya-tsubame",
       "name": "釜屋燕",
       "image": "assets/img/characters/support/kamataya-tsubame.jpg",
@@ -169,36 +239,6 @@
       "imageEn": "assets/img/characters/support/en/kohinata-yume.jpg",
       "nameEn": "Yume Kohinata",
       "descriptionEn": "An underclassman Kumiko met in her second year, a trumpet player. A superb performer who sorely lacks confidence. After her senior Tomoe Kabe offered her encouragement in her first year, her perpetually downcast head finally lifted a little."
-    },
-    {
-      "id": "tanaka-asuka",
-      "name": "田中明日香",
-      "image": "assets/img/characters/support/tanaka-asuka.jpg",
-      "group": "support",
-      "description": "久美子一年级时同在低音声部的学姐，曾是上低音号手。考上京都大学后，留给久美子的除去唯她才能理解的幽默感，也只剩下些触不可及的珍贵回忆，是久美子最仰慕的人。",
-      "imageEn": "assets/img/characters/support/en/tanaka-asuka.jpg",
-      "nameEn": "Asuka Tanaka",
-      "descriptionEn": "A senior from the bass section during Kumiko's first year, formerly a euphonium player. After leaving for Kyoto University, what remained with Kumiko were a brand of humor only Kumiko could understand, and precious memories now forever out of reach. She is the person Kumiko admires most."
-    },
-    {
-      "id": "ogasawara-haruka",
-      "name": "小笠原晴香",
-      "image": "assets/img/characters/support/ogasawara-haruka.jpg",
-      "group": "support",
-      "description": "久美子一年级时北宇治吹奏部的部长，上低音萨克斯乐手。以温柔著称的爱哭鬼，曾以此风靡校报版面，可一旦遇到值得坚持的人或事物，她从来不会让人失望。",
-      "imageEn": "assets/img/characters/support/en/ogasawara-haruka.jpg",
-      "nameEn": "Haruka Ogasawara",
-      "descriptionEn": "President of the Kitauji Concert Band in Kumiko's first year, a baritone saxophone player. A kind-hearted crybaby whose tearful moments once filled the school newspaper, she may be easily moved to tears, but she will never disappoint when it comes to the people and things she truly believes in."
-    },
-    {
-      "id": "kaizuka-mizore",
-      "name": "铠冢霙",
-      "image": "assets/img/characters/support/kaizuka-mizore.jpg",
-      "group": "support",
-      "description": "去年和久美子同在北宇治吹奏部的学姐，双簧管乐手，现为京都音乐大学的学生。在新校园里，极高的音乐理解与神秘的生活作风让人不禁心驰神往，已使她被动拥有一个由若干聒噪学妹组建的应援会。然而，她宁愿所有都在改变，也仍执拗地固守心底一块小小的净土，留给她最珍视的另一个人。",
-      "imageEn": "assets/img/characters/support/en/kaizuka-mizore.jpg",
-      "nameEn": "Mizore Yoroizuka",
-      "descriptionEn": "A senior in the Kitauji Concert Band during Kumiko's second year, an oboe player now studying at Kyoto University of Music. On her new campus, her profound musical insight and enigmatic lifestyle have earned her a fan club of boisterous underclassmen. Yet she still guards a small sanctuary in her heart, reserved for the person she treasures most."
     },
     {
       "id": "taki-noboru",
@@ -271,16 +311,6 @@
       "descriptionEn": "Kumiko's classmate and good friend from middle school, now president of the Rikka High School Concert Band.\nA prodigiously gifted hard worker, she leads Rikka in defending its marching crown while striding boldly toward her own musical dreams."
     },
     {
-      "id": "oumai-akiko",
-      "name": "黄前明子",
-      "image": "assets/img/characters/support/oumai-akiko.jpg",
-      "group": "support",
-      "description": "家庭主妇，久美子坚实的后盾。支持并尊重女儿的决定——大女儿如此，二女儿亦然。",
-      "imageEn": "assets/img/characters/support/en/oumai-akiko.jpg",
-      "nameEn": "Akiko Oumae",
-      "descriptionEn": "A homemaker, and Kumiko's staunchest supporter. She supports and respects her daughters' decisions—true for her elder daughter, and just as true for her younger."
-    },
-    {
       "id": "kumiko-father",
       "name": "黄前健太郎",
       "image": "assets/img/characters/support/kumiko-father.jpg",
@@ -291,44 +321,14 @@
       "descriptionEn": "A company employee who has reservations about Kumiko taking on the role of band president as she prepares for the next stage of her education. The two often find themselves at odds across the dinner table."
     },
     {
-      "id": "kaori-nakaseko",
-      "name": "中世古香织",
-      "nameEn": "Kaori Nakaseko",
-      "image": "assets/img/characters/support/kaori-nakaseko.jpg",
-      "imageEn": "assets/img/characters/support/en/kaori-nakaseko.jpg",
+      "id": "oumai-akiko",
+      "name": "黄前明子",
+      "image": "assets/img/characters/support/oumai-akiko.jpg",
       "group": "support",
-      "description": "久美子一年级时北宇治吹奏部的学姐，曾是小号手。不愧于公认的天使称号，现在作为护士正处于救死扶伤的前线。自认明日香是她的特别，可总忘记她自己也有很多特别之处。",
-      "descriptionEn": "A senior in the Kitauji Concert Band during Kumiko's first year, formerly a trumpet player. She lives up to her universally acknowledged title of \"angel,\" and now serves on the front lines of saving lives as a nurse. Asuka, she insists, is her special someone\u2014yet she always forgets how special she is."
-    },
-    {
-      "id": "natsuki-nakagawa",
-      "name": "中川夏纪",
-      "nameEn": "Natsuki Nakagawa",
-      "image": "assets/img/characters/support/natsuki-nakagawa.jpg",
-      "imageEn": "assets/img/characters/support/en/natsuki-nakagawa.jpg",
-      "group": "support",
-      "description": "去年和久美子同在低音声部的学姐，曾是上低音号手兼吹奏部副部长，现为安特卫普蓝乐队的吉他手/贝斯手。在与同一所大学的吉川优子同居前，靠重金属音乐和哥特装饰一时风头无两，现已受室友教训“改过自新”。常常自嘲追逐着某人的幻影，却总是后知后觉——她往往就在眼前。",
-      "descriptionEn": "A senior from the bass section in Kumiko's second year, formerly a euphonium player and vice president of the band; now guitarist/bassist of the Antwerp Blue Band. Before moving in with Yuko Yoshikawa\u2014who attends the same university\u2014she made waves with heavy metal and gothic fashion; she has since been \"reformed\" under her roommate's stern tutelage. She likes to joke that she's been chasing someone's phantom, always the last to notice: that someone is usually right before her eyes."
-    },
-    {
-      "id": "yuko-yoshikawa",
-      "name": "吉川优子",
-      "nameEn": "Yuko Yoshikawa",
-      "image": "assets/img/characters/support/yuko-yoshikawa.jpg",
-      "imageEn": "assets/img/characters/support/en/yuko-yoshikawa.jpg",
-      "group": "support",
-      "description": "去年和久美子同在北宇治吹奏部的学姐，曾是小号手兼吹奏部部长，现为安特卫普蓝乐队的吉他手/主唱。在与同一所大学的中川夏纪同居前，一度贬低超辣麻婆豆腐和爵士摇滚，现已与室友共同“沉沦其中”。常常不平于世间不公，却又总躲在某人影子里，巴望着这份阴凉只庇护着自己。",
-      "descriptionEn": "A senior in the Kitauji Concert Band in Kumiko's second year, formerly a trumpet player and president of the band; now guitarist and lead vocalist of the Antwerp Blue Band. Before moving in with Natsuki Nakagawa\u2014who attends the same university\u2014she once scorned ultra-spicy mapo tofu and jazz-rock; she has since sunk into both, right alongside her roommate. She rails against the injustice of the world, yet forever hides in someone's shadow\u2014secretly wishing that shade sheltered her alone."
-    },
-    {
-      "id": "nozomi-kasaki",
-      "name": "伞木希美",
-      "nameEn": "Nozomi Kasaki",
-      "image": "assets/img/characters/support/nozomi-kasaki.jpg",
-      "imageEn": "assets/img/characters/support/en/nozomi-kasaki.jpg",
-      "group": "support",
-      "description": "去年和久美子同在北宇治吹奏部的学姐，长笛手，现为大学管弦乐团的长笛次席。高中毕业后，为迎接全新生活而改造自己的妆容与性格，以其给人率真和英气的第一印象，连续荣登乐团人气投票月榜top3。但只有她自己在疑惑，这些无谓的付出到底是为了另一个人，还是长不大的伞木希美。",
-      "descriptionEn": "A senior in the Kitauji Concert Band in Kumiko's second year, a flutist, now second-chair flute of her university orchestra. After graduation, she remade her look and her personality to greet a brand-new life, and her frank, gallant charm has kept her in the top 3 of the orchestra's monthly popularity polls ever since. Yet she alone wonders: are all these thankless efforts for the sake of someone else\u2014or for the Nozomi Kasaki who never grew up?"
+      "description": "家庭主妇，久美子坚实的后盾。支持并尊重女儿的决定——大女儿如此，二女儿亦然。",
+      "imageEn": "assets/img/characters/support/en/oumai-akiko.jpg",
+      "nameEn": "Akiko Oumae",
+      "descriptionEn": "A homemaker, and Kumiko's staunchest supporter. She supports and respects her daughters' decisions—true for her elder daughter, and just as true for her younger."
     }
   ]
 }
