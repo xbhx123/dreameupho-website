@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资讯更新 — DreamEupho 梦想悠风</title>
+  <meta name="description" content="《吹响吧！上低音号》三年级篇同人衍生视觉小说《DreamEupho 梦想悠风》官方资讯中心与开发文档。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" href="assets/img/logo/DreamEupho_LOGO_b.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+
+<!-- ================= 五线谱滚动进度条 ================= -->
+<div class="progress" aria-hidden="true">
+  <div class="progress-line"></div>
+  <div class="progress-note">♪</div>
+</div>
+
+<!-- ================= 顶部导航「节目单谱架」 ================= -->
+<nav class="nav" id="nav" aria-label="全站导航">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="nav-logo"><img src="assets/img/logo/DreamEupho_LOGO_a.png" alt="DreamEupho"></span>
+    </a>
+
+    <div class="nav-links">
+      <a href="index.html#gallery" class="nav-link" data-i18n="navGallery">游戏画面</a>
+      <a href="index.html#intro" class="nav-link" data-i18n="navIntro">故事介绍</a>
+      <a href="index.html#characters" class="nav-link" data-i18n="navChars">登场角色</a>
+      <a href="index.html#credits" class="nav-link" data-i18n="navCredits">制作成员</a>
+      <a href="news.html" class="nav-link active" data-i18n="navNews">资讯更新</a>
+      <a href="recruit.html" class="nav-link" data-i18n="navJoin">加入我们</a>
+    </div>
+
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="切换主题"><span class="tt-sun" aria-hidden="true">☀</span><span class="tt-moon" aria-hidden="true">☾</span></button>
+      <a href="recruit.html" class="btn btn-primary nav-cta"><span data-i18n="navJoin">加入我们</span></a>
+      <button type="button" class="hamburger" id="hamburger" aria-label="打开菜单" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="h-note">♪</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- 移动端全屏抽屉菜单 -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-head">
+    <span class="mm-brandimg"><img src="assets/img/logo/DreamEupho_LOGO_b.png" alt=""></span>
+    <button type="button" class="mm-close" id="mmClose" aria-label="关闭菜单">✕</button>
+  </div>
+  <div class="mm-links">
+    <a href="index.html#gallery" class="mm-link" data-i18n="navGallery">游戏画面</a>
+    <a href="index.html#intro" class="mm-link" data-i18n="navIntro">故事介绍</a>
+    <a href="index.html#characters" class="mm-link" data-i18n="navChars">登场角色</a>
+    <a href="index.html#credits" class="mm-link" data-i18n="navCredits">演职人员</a>
+    <a href="news.html" class="mm-link active" data-i18n="navNews">资讯更新</a>
+    <a href="recruit.html" class="mm-link mm-join" data-i18n="navJoin">加入我们</a>
+  </div>
+  <div class="mm-bottom" style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:12px;border-top:1px solid rgba(255,255,255,0.1);">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">中</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="切换主题"><span class="tt-sun" aria-hidden="true">☀</span><span class="tt-moon" aria-hidden="true">☾</span></button>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ================= 乐章头图 Header ================= -->
+  <header class="news-head">
+    <div class="hero-bgimg" style="background-image: url('assets/img/gallery/gallery-06.webp');"></div>
+    <div class="hero-shade"></div>
+    <div class="news-head-content">
+      <div class="news-head-tag" data-i18n="headTag">OP. 05 · PROGRAM</div>
+      <h1 class="news-head-title" data-i18n="headTitle">资讯更新</h1>
+      <p class="news-head-sub" data-i18n="headSub">追踪制作进展、招募动态、官方公告与资源下载</p>
+    </div>
+  </header>
+
+  <!-- 云朵波浪衔接 -->
+  <svg class="foot-cloud" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="transform: rotate(180deg); margin-top: -1px; margin-bottom: -1px;">
+    <defs>
+      <linearGradient id="gNightHead" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#0F3D6B"/>
+        <stop offset="1" stop-color="#0A2C4F"/>
+      </linearGradient>
+    </defs>
+    <path d="M0,72 L0,40 C200,10 420,58 760,44 C1080,30 1260,60 1440,36 L1440,72 Z" fill="url(#gNightHead)"/>
+  </svg>
+
+  <!-- ================= 主内容区 ================= -->
+  <div class="news-main-wrap">
+
+    <!-- 视图 1：资讯列表视图 -->
+    <section id="newsListView">
+      <div class="news-toolbar">
+        <div class="news-filters" role="tablist" aria-label="资讯分类">
+          <button type="button" class="news-tab-btn active" data-cat="all" data-i18n="tagAll">全部</button>
+          <button type="button" class="news-tab-btn" data-cat="notice" data-i18n="tagNotice">公告</button>
+          <button type="button" class="news-tab-btn" data-cat="recruit" data-i18n="tagRecruit">招募</button>
+          <button type="button" class="news-tab-btn" data-cat="dev" data-i18n="tagDev">开发日志</button>
+          <button type="button" class="news-tab-btn" data-cat="translate" data-i18n="tagTranslate">翻译</button>
+        </div>
+
+        <div class="news-search-wrap">
+          <input type="search" id="newsSearchInput" class="news-search-input" placeholder="搜索资讯标题或正文关键词…" aria-label="搜索资讯">
+          <span class="news-search-icon" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <!-- 资讯卡片网格列表 -->
+      <div class="news-list-grid" id="newsListGrid">
+        <!-- 由 js/news.js 动态渲染 -->
+      </div>
+
+      <!-- 空状态 -->
+      <div class="news-empty-state" id="newsEmptyState" style="display: none;">
+        <span class="news-empty-icon" aria-hidden="true">𝄞</span>
+        <h3 style="font-size: 17px; margin-bottom: 8px;" data-i18n="emptyTitle">暂无匹配的资讯</h3>
+        <p style="font-size: 13.5px; margin: 0;">可以尝试切换分类或搜索其他关键词。</p>
+      </div>
+    </section>
+
+    <!-- 视图 2：文章与 Markdown 文档详情视图（初始隐藏） -->
+    <section id="newsDetailView" class="news-article-view" style="display: none;">
+      <div class="news-article-topbar">
+        <button type="button" id="newsBackBtn" class="news-back-link" data-i18n="backList">← 返回资讯列表</button>
+        <div class="news-article-tools">
+          <button type="button" id="copyLinkBtn" class="news-tool-btn">🔗 <span data-i18n="copyLink">复制链接</span></button>
+          <a id="viewRawBtn" class="news-tool-btn" style="display: none;">📝 <span data-i18n="openRaw">查看 Markdown 原文</span></a>
+        </div>
+      </div>
+
+      <header class="news-article-header">
+        <div class="news-article-meta">
+          <span id="articleTag" class="chip">资讯</span>
+          <span id="articleDate">2026-08-15</span>
+          <span id="articleReadTime" style="color:var(--slate);">约 2 分钟阅读</span>
+        </div>
+        <h1 id="articleTitle" class="news-article-title">文章标题加载中…</h1>
+        <hr class="news-article-divider">
+      </header>
+
+      <!-- Markdown 正文渲染容器 -->
+      <article id="articleBody" class="markdown-body">
+        <!-- 由 marked.parse 渲染生成的 HTML -->
+      </article>
+
+      <!-- 附件下载卡片区 -->
+      <div id="articleAttachments" class="news-attachments-box" style="display: none;">
+        <!-- 由 news.js 渲染 -->
+      </div>
+
+      <!-- 上一篇 / 下一篇导航 -->
+      <footer id="articleNav" class="news-article-nav">
+        <!-- 由 news.js 渲染 -->
+      </footer>
+    </section>
+
+  </div>
+
+  <!-- ================= 底部招募 CTA ================= -->
+  <section class="cta">
+    <div class="cta-note cn-1" aria-hidden="true">♪</div>
+    <div class="cta-note cn-2" aria-hidden="true">♫</div>
+    <div class="cta-content" style="text-align: center;">
+      <h2 style="font-size: clamp(22px, 3.5vw, 32px); font-weight: 800; color: #FFFFFF; margin-bottom: 12px;">想要与我们一起谱写旋律吗？</h2>
+      <p style="font-size: 15px; color: rgba(255,255,255,0.85); max-width: 600px; margin: 0 auto 24px; line-height: 1.7;">
+        剧本润色、管乐实录、角色配音、CG立绘、引擎开发持续招募中，诚挚期待你的加入！
+      </p>
+      <a href="recruit.html" class="btn btn-gold btn-lg">查看招募岗位与加入方式 →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= 页脚 ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="foot-brand">
+        <img src="assets/img/logo/DreamEupho_LOGO_a.png" alt="DreamEupho 梦想悠风" class="foot-logo">
+        <p class="foot-tagline" data-i18n="footTagline">A MELODY TOWARD THE FUTURE</p>
+      </div>
+      <div class="foot-social">
+        <a href="https://space.bilibili.com/1309393596" target="_blank" rel="noopener">bilibili</a>
+        <a href="https://weibo.com" target="_blank" rel="noopener">微博</a>
+        <a href="https://www.xiaohongshu.com" target="_blank" rel="noopener">小红书</a>
+        <a href="mailto:dreameupho@163.com">Email</a>
+        <a href="https://discord.gg/eeGYKxgxV" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+
+    <hr class="foot-divider">
+
+    <div class="foot-bottom">
+      <span><span id="footCopyright">© 2026 DreamEupho 制作组</span> <span class="gold-note">♪</span></span>
+      <span id="footDoujin">同人非官方作品，与原作版权方无关</span>
+      <span class="finale">FINALE ♪</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 引入第三方开源 Markdown 解析器与项目脚本 -->
+<script src="js/marked.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/news.js"></script>
+</body>
+</html>

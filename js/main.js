@@ -237,6 +237,13 @@
   /* 块级：段落 / #~### 标题 / - 列表 */
   function mdToHtml(md) {
     if (!md) return "";
+    if (typeof window.marked !== "undefined" && typeof window.marked.parse === "function") {
+      try {
+        return window.marked.parse(md, { gfm: true, breaks: true });
+      } catch (e) {
+        console.warn("Marked parse error in main.js, falling back:", e);
+      }
+    }
     var lines = escapeHtml(md).replace(/\r\n?/g, "\n").split("\n");
     var html = "";
     var inList = false;
@@ -274,6 +281,7 @@
       .replace(/\*\*([^*]*)\*\*/g, "$1")
       .replace(/\*([^*]*)\*/g, "$1")
       .replace(/^\s*[-*]\s+/gm, "")
+      .replace(/^\s*>\s*/gm, "")
       .replace(/\s+/g, " ").trim();
   }
 
@@ -292,9 +300,18 @@
 
     var zh = currentLang === "zh";
     var items = effectiveNews();
+    if (!items || !items.length) {
+      listEl.innerHTML = '<div class="empty-news fade-up in" style="text-align:center;padding:40px 20px 24px;color:var(--slate);">' +
+        '<span class="gold-note" style="font-size:24px;display:block;margin-bottom:10px;color:var(--gold);">♪</span>' +
+        '<p style="font-size:15px;margin:0 0 16px;color:var(--text);font-weight:500;">' + (zh ? "暂无最新动态，官方资讯中心锐意筹备中" : "No updates yet. Official news center is in preparation.") + '</p>' +
+        '<a href="news.html" class="btn btn-outline" style="display:inline-block;padding:8px 22px;font-size:13px;">' + (zh ? "前往资讯主页 →" : "Visit News Center →") + '</a>' +
+        '</div>';
+      if (moreEl) moreEl.style.display = "none";
+      return;
+    }
     listEl.innerHTML = items.map(function (n) {
       var d = String(n.date || "").split("-");
-      var tagCls = n.tag === "招募" ? "chip-gold" : (n.tag === "公告" ? "chip-slate" : "chip");
+      var tagCls = n.tag === "招募" ? "chip-gold" : (n.tag === "公告" ? "chip-slate" : (n.tag === "翻译" || n.tag === "访谈" ? "chip-blue" : "chip"));
       var title = zh ? n.title : (n.titleEn || n.title);
       var content = zh ? n.content : (n.contentEn || n.content);
       var inner =
@@ -309,14 +326,15 @@
       }
       /* 常规资讯：点击展开 markdown 正文 */
       var isOpen = !!newsOpen[n.id];
+      var articleLink = '<div style="margin-top:16px;text-align:right;"><a href="news.html?id=' + n.id + '" class="link-btn" style="font-size:12.5px;">' + (zh ? "在资讯更新页完整查看 ↗" : "View in News Page ↗") + '</a></div>';
       return '<div class="news-item fade-up' + (isOpen ? " open" : "") + '" data-news-id="' + n.id + '">' +
         '<div class="news-row nr-toggle" data-expand>' + inner + "</div>" +
-        '<div class="nr-body-full">' + mdToHtml(content) + "</div>" +
+        '<div class="nr-body-full markdown-body">' + mdToHtml(content) + articleLink + "</div>" +
         "</div>";
     }).join("");
     bindNewsToggle(listEl);
 
-    if (moreEl) moreEl.style.display = items.length > 5 ? "" : "none";
+    if (moreEl) moreEl.style.display = items.length > 3 ? "" : "none";
   }
 
   function bindNewsToggle(listEl) {
@@ -336,11 +354,21 @@
   function loadNews() {
     if (location.protocol === "file:") return;   /* file:// 无法 fetch，直接用内联数据 */
     fetch(NEWS_API, { headers: { "Accept": "application/json" } })
-      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
       .then(function (d) {
         backendNews = (d && d.ok && Array.isArray(d.news)) ? d.news : null;
       })
-      .catch(function () { backendNews = null; })
+      .catch(function () {
+        return fetch("data/news.json", { cache: "no-cache" })
+          .then(function (r) { return r.json(); })
+          .then(function (items) {
+            backendNews = Array.isArray(items) ? items : null;
+          })
+          .catch(function () { backendNews = null; });
+      })
       .then(function () { renderNews(); });
   }
 
@@ -732,9 +760,10 @@
     var ticking = false;
     function update() {
       ticking = false;
-      var th = Math.max(window.innerHeight * 0.8, 400);
+      var isRecr = document.body && document.body.hasAttribute("data-recr");
+      var th = isRecr ? 120 : Math.max(window.innerHeight * 0.8, 400);
       nav.classList.toggle("paper", window.scrollY > th);
-      nav.classList.toggle("scrolled", window.scrollY > th + window.innerHeight * 0.5);
+      nav.classList.toggle("scrolled", window.scrollY > th + (isRecr ? 40 : window.innerHeight * 0.5));
     }
     window.addEventListener("scroll", function () {
       if (!ticking) { ticking = true; requestAnimationFrame(update); }

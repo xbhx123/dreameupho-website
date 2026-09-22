@@ -52,6 +52,11 @@ def get_db():
         content TEXT NOT NULL,
         created_at TEXT NOT NULL
     )''')
+    for col, ctype in [('attachments', "TEXT DEFAULT '[]'"), ('title_en', "TEXT DEFAULT ''"), ('content_en', "TEXT DEFAULT ''")]:
+        try:
+            conn.execute(f'ALTER TABLE news ADD COLUMN {col} {ctype}')
+        except Exception:
+            pass
     conn.commit()
     return conn
 
@@ -121,9 +126,25 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, {'ok': True, 'count': n})
         elif path == '/api/news':
             conn = get_db()
-            rows = conn.execute('SELECT id, title, date, tag, content FROM news ORDER BY date DESC, id DESC').fetchall()
+            rows = conn.execute('SELECT id, title, date, tag, content, attachments, title_en, content_en FROM news ORDER BY date DESC, id DESC').fetchall()
             conn.close()
-            news = [{'id': r[0], 'title': r[1], 'date': r[2], 'tag': r[3], 'content': r[4]} for r in rows]
+            news = []
+            for r in rows:
+                atts = []
+                try:
+                    atts = json.loads(r[5]) if r[5] else []
+                except Exception:
+                    pass
+                news.append({
+                    'id': r[0],
+                    'title': r[1],
+                    'date': r[2],
+                    'tag': r[3],
+                    'content': r[4],
+                    'attachments': atts,
+                    'titleEn': r[6] or r[1],
+                    'contentEn': r[7] or r[4]
+                })
             self._send(200, {'ok': True, 'news': news})
         elif path == '/api/admin/stats':
             auth = check_admin(self.headers)

@@ -1,4 +1,4 @@
-﻿{
+﻿﻿{
   "navIntro": {
     "zh-Hans": "游戏介绍",
     "zh-Hant": "遊戲介紹",
@@ -73,6 +73,21 @@
     "pt": "Notícias",
     "it": "Notizie",
     "pl": "Aktualności"
+  },
+  "navJoin": {
+    "zh-Hans": "加入我们",
+    "zh-Hant": "加入我們",
+    "ja": "採用情報",
+    "en": "Join Us",
+    "ko": "채용 정보",
+    "ru": "Присоединяйтесь",
+    "de": "Mitmachen",
+    "fr": "Rejoignez-nous",
+    "es": "Únete",
+    "es-LA": "Únete a nosotros",
+    "pt": "Junte-se a nós",
+    "it": "Unisciti a noi",
+    "pl": "Dołącz do nas"
   },
   "backHome": {
     "zh-Hans": "返回首页",
