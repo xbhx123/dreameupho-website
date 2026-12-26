@@ -142,6 +142,14 @@ python3 server/notify_release.py --dry-run    # 先预览名单
 - 站点为静态托管，无需 Node/构建；若未来接入资讯后台/论坛，按 `开发计划书.md` 的演进路线规划
 - 国内访问 GitHub 不稳时，服务器拉取/更新可用镜像或代理
 
+## 许可证
+
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（source-available，非 OSI 开源）。
+
+- SPDX: `LicenseRef-MITNC-1.1`
+- 除 LICENSE 中定义的 Excluded Party 外，任何人可自由使用、复制、修改、分发和商用。
+- 第三方代码、素材和依赖保留其各自原有的许可与版权。
+
 ## 联系方式
 
 - QQ 玩家群/招募群：1029729353 / 1022882012
