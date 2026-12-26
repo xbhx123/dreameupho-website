@@ -1,5 +1,7 @@
 # DreamEupho 梦想悠风 — 宣传网站
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 《吹响吧！上低音号》三年级篇同人衍生视觉小说（DreamEupho 梦想悠风）的官方宣传网站。
 
 **标语**：通向未来的旋律♪ ｜ A Melody Toward the Future
